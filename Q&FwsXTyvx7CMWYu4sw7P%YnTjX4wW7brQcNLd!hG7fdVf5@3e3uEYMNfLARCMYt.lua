@@ -39,4 +39,5 @@ return true, {
   "1(AdLrA(d4!+cw)", --mj小号暂时
   "]?hjgjo8>XMnjE", --牢梦暂时
   "<2Q-]U5<k$EmBA+", --牢梦暂时
+  "lxxK]#TVsp+8iNp=",--mj小号
 }
