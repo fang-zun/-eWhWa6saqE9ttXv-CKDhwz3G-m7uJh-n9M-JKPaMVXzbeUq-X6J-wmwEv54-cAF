@@ -1,6 +1,7 @@
 return true, {
     "W=34+0b4pK(s(",
     "n%~EXEihko@A,",
+    "id3v1B.Y!v?r^w",
     "j#&zwz~$7vL+]",
     ";oG6?-]%0W]N*wY~*",
     "+J&4BbwINWIXR.*<+k",
